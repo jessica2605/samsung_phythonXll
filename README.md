@@ -1,1 +1,1 @@
-# samsung_phythonXll
+# partogiisamsung15
